@@ -158,3 +158,123 @@ npx mocha .\syllabusFilter.test.js
 ---
 
 ## `References`:[Mocha](https://mochajs.org/)
+
+
+<table style="width:100%; border-collapse: collapse; text-align: left;">
+  <thead>
+    <tr style="background-color: #4CAF50; color: white;">
+      <th style="padding: 10px;">🧑‍💻 Contributor</th>
+      <th style="padding: 10px;">📝 Tasks</th>
+      <th style="padding: 10px;">📊 Progress</th>
+      <th style="padding: 10px;">🔀 Branch</th>
+      <th style="padding: 10px;">📌 Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background-color: #f2f2f2;">
+      <td style="padding: 10px;">IA (Iffat Ara Sanzida)</td>
+      <td style="padding: 10px;">
+        ✅ Admin Page <br>
+        ✅ View/Add Product Request <br>
+        ✅ Documentation, Unit Testing, TDD
+      </td>
+      <td style="padding: 10px;">
+        <div style="position: relative; height: 24px; background-color: #ddd; border-radius: 12px; overflow: hidden;">
+          <div style="width: 100%; height: 100%; background-color: #4CAF50;"></div>
+        </div>
+        <small>100% Complete</small>
+      </td>
+      <td style="padding: 10px;">`rent_sanzida`</td>
+      <td style="padding: 10px;">
+        <span style="background-color: #4CAF50; color: white; padding: 5px 10px; border-radius: 12px;">🎯 Completed</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 10px;">JF (Jannat Fardous)</td>
+      <td style="padding: 10px;">
+        ✅ Payment App <br>
+        ✅ Payment Form (Success Message) <br>
+        ✅ Unit Testing, TDD, Documentation
+      </td>
+      <td style="padding: 10px;">
+        <div style="position: relative; height: 24px; background-color: #ddd; border-radius: 12px; overflow: hidden;">
+          <div style="width: 100%; height: 100%; background-color: #4CAF50;"></div>
+        </div>
+        <small>100% Complete</small>
+      </td>
+      <td style="padding: 10px;">`rent_jannat`</td>
+     <td style="padding: 10px;">
+  <span style="
+    background-color: #28a745;  /* Solid green background */
+    color: white;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 15px;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  ">
+    ✅ Completed
+  </span>
+</td>
+
+    </tr>
+
+    <tr style="background-color: #f2f2f2;">
+      <td style="padding: 10px;">SB (Sumaita Binte)</td>
+      <td style="padding: 10px;">
+        ✅ Search App <br>
+        ✅ Search Bar Added
+      </td>
+      <td style="padding: 10px;">
+        <div style="position: relative; height: 24px; background-color: #ddd; border-radius: 12px; overflow: hidden;">
+          <div style="width: 70%; height: 100%; background-color: #FF9800;"></div>
+        </div>
+        <small>70% Complete</small>
+      </td>
+      <td style="padding: 10px;">`rent_sumaita`</td>
+      <td style="padding: 10px;">
+        <span style="background-color: #FF9800; color: white; padding: 5px 10px; border-radius: 12px;">🔄 In Progress</span>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding: 10px;">FR (Farida Rahman)</td>
+      <td style="padding: 10px;">
+        ✅ Delivery App <br>
+        ✅ Models Added & Registered
+      </td>
+      <td style="padding: 10px;">
+        <div style="position: relative; height: 24px; background-color: #ddd; border-radius: 12px; overflow: hidden;">
+          <div style="width: 100%; height: 100%; background-color: #4CAF50;"></div>
+        </div>
+        <small>100% Complete</small>
+      </td>
+      <td style="padding: 10px;">`rent_farida`</td>
+      <td style="padding: 10px;">
+        <span style="background-color: #4CAF50; color: white; padding: 5px 10px; border-radius: 12px;">🎯 Completed</span>
+      </td>
+    </tr>
+
+    <tr style="background-color: #f2f2f2;">
+      <td style="padding: 10px;">AA (Aariz Ahmed)</td>
+      <td style="padding: 10px;">
+        ✅ Branch Creation & Cloning Completed <br>
+        ⏳ Will Start Development
+      </td>
+      <td style="padding: 10px;">
+        <div style="position: relative; height: 24px; background-color: #ddd; border-radius: 12px; overflow: hidden;">
+          <div style="width: 50%; height: 100%; background-color: #607D8B;"></div>
+        </div>
+        <small>50% Complete</small>
+      </td>
+      <td style="padding: 10px;">`rent_aariz`</td>
+      <td style="padding: 10px;">
+        <span style="background-color: #607D8B; color: white; padding: 5px 10px; border-radius: 12px;">⏳ Pending</span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+---
+
