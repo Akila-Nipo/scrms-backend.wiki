@@ -2,26 +2,19 @@
 
 ### 🛠️ **Decisions for Sprint-1 Planning:**
 
-1. **🗂️ Product Backlog and Sprint Backlog**: 
-   - We have decided to create a Product Backlog and Sprint Backlog in Trello.
+1. **🗂️ Product Backlog and Sprint Backlog**: We have decided to create a Product Backlog and Sprint Backlog in Trello.
 
-2. **⏱️ Time Tracking**: 
-   - Decided to maintain Toggl for keeping track of the sprint in more detail.
+2. **⏱️ Time Tracking**: We will maintain Toggl for keeping track of the sprint in more detail.
 
-3. **📅 Daily SCRUM Meeting**: 
-   - Scrum meeting scheduled at **10 PM** every day.
+3. **📅 Daily SCRUM Meeting**: The Scrum meeting is scheduled for **10 PM** every day.
 
-4. **👨‍🏫 Scrum Master**: 
-   - TM
+4. **👨‍🏫 Scrum Master**: TM
 
-5. **👥 Scrum Team Members**: 
-   - SH, UJ, TS, RAI, AN
+5. **👥 Scrum Team Members**: SH, UJ, TS, RAI, AN
 
-6. **📝 Git Commit Message Format**: 
-   - The git commit message format will be **`<< Action >> by << name >>`**.
+6. **📝 Git Commit Message Format**: The git commit message format will be **`<< Action >> by << name >>`**.
 
-7. **🌿 Branch Naming Convention**: 
-   - Decided to create branches for every member in the format **`classRoutine_memberName`**.
+7. **🌳 Branch Naming Convention**: We will create branches for every member in the format **`classRoutine_memberName`**.
 
 ---
 
@@ -55,6 +48,8 @@
 
 ➡️ Add necessary documentation.
 
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
+
 **👤 Assigned to:** Jannati Tajrimin Mitu (TM)  
 
 **🗓️ Deadline:** Nov 2, 2024  
@@ -75,6 +70,9 @@
 
 ➡️ Handle errors and set permissions.
 
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
+
+
 **👤 Assigned to:** Sadia Hossain (SH)  
 
 **🗓️ Deadline:** Nov 2, 2024  
@@ -90,6 +88,8 @@
 ➡️ Ensure prerequisites for course uploads are met.
 
 ➡️ Provide error handling for incorrect formats and upload failures.
+
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
 
 **👤 Assigned to:** Rubayed All Islam (RAI)  
 
@@ -107,7 +107,7 @@
 
 ➡️ Ensure smooth API interaction between frontend and backend.
 
-➡️ Conduct unit testing.
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
 
 **👤 Assigned to:** Akila Nipo (AN)  
 
@@ -125,7 +125,7 @@
 
 ➡️ Ensure keyword-based search functionality.
 
-➡️ Conduct unit testing and follow coding standards.
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
 
 **👤 Assigned to:** Trisha Sarkar (TS)  
 
@@ -143,7 +143,7 @@
 
 ➡️ Ensure accurate keyword-based search functionality.
 
-➡️ Follow coding standards and include thorough documentation.
+➡️ Conduct unit testing, follow coding standards and include thorough documentation.
 
 **👤 Assigned to:** Umma Sumaiya Jahan (UJ)  
 
