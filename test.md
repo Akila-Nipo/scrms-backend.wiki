@@ -25,18 +25,7 @@
 
 ---
 
-### 📋 **Sprint 1 Backlog and General Actions:**
 
-| **Task**                                          | **Details**                                                                                                                                                                                                                                                    | **Assigned to**                   | **Deadline**    |
-|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-----------------|
-| **👤 View Personalized Dashboard**                | <div>**📝 Task**: <ul><li>Display a personalized dashboard for each role (teacher, student, staff, superuser).</li><li>Ensure users are logged in/registered before access.</li><li>Conduct unit testing and follow coding standards.</li><li>Add necessary documentation.</li></ul></div> | <div align="center">**👤 Jannati Tajrimin Mitu (TM)**</div>  | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-| **📁 Upload File**                                | <div>**📝 Task**: <ul><li>Store various information (departments, students, teachers, etc.).</li><li>Choose accepted file formats (.pdf, .csv, .xml).</li><li>Add a user-friendly upload button.</li><li>Configure server for secure storage.</li><li>Handle errors and set permissions.</li></ul></div> | <div align="center">**👤 Sadia Hossain (SH)**</div>          | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-| **📚 Assign Course Teacher**                       | <div>**📝 Task**: <ul><li>Enable Super User to assign teachers to courses by uploading a CSV file.</li><li>Ensure prerequisites for course uploads are met.</li><li>Provide error handling for incorrect formats and upload failures.</li></ul></div>                                        | <div align="center">**👤 Rubayed All Islam (RAI)**</div>     | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-| **🛠️ Generate Class Routine**                      | <div>**📝 Task**: <ul><li>Design a frontend interface for inputting routine parameters.</li><li>Implement logic based on room availability and teacher preferences.</li><li>Ensure smooth API interaction between frontend and backend.</li><li>Conduct unit testing.</li></ul></div> | <div align="center">**👤 Akila Nipo (AN)**</div>             | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-| **📅 View Class Routine**                          | <div>**📝 Task**: <ul><li>Implement a search bar for viewing class routines.</li><li>Add filtering options based on routine type.</li><li>Ensure keyword-based search functionality.</li><li>Conduct unit testing and follow coding standards.</li></ul></div>                                      | <div align="center">**👤 Trisha Sarkar (TS)**</div>          | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-| **🔍 View Class Representative Information**       | <div>**📝 Task**: <ul><li>Add a search bar for Class Representative (CR) information.</li><li>Implement filtering options by department, semester, and name.</li><li>Ensure accurate keyword-based search functionality.</li><li>Follow coding standards and include thorough documentation.</li></ul></div> | <div align="center">**👤 Umma Sumaiya Jahan (UJ)**</div>     | <div align="center">**🗓️ Nov 2, 2024**</div>    |
-
----
 
 ### ✅ **Definition of Done (DoD):**
 
@@ -53,7 +42,6 @@
 ---
 ### 📋 **Sprint 1 Backlog and General Actions**
 
----
 
 #### **`👤 View Personalized Dashboard`**
 
@@ -168,3 +156,17 @@
 The retrospective meeting is scheduled for **November 2nd** to review the sprint's performance, including successes, areas for improvement, and potential adjustments for the upcoming sprint, in collaboration with the supervisor. 
 
 We will ensure regular communication among team members through daily scrum meetings and discussions on Discord. This ensures seamless progress and fosters collaboration throughout the sprint duration.
+
+---
+### 📋 **Sprint 1 Backlog and General Actions:**
+
+| **Task**                                          | **Details**                                                                                                                                                                                                                                                    | **Assigned to**                   | **Deadline**    |
+|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-----------------|
+| **👤 View Personalized Dashboard**                | <div>**📝 Task**: <ul><li>Display a personalized dashboard for each role (teacher, student, staff, superuser).</li><li>Ensure users are logged in/registered before access.</li><li>Conduct unit testing and follow coding standards.</li><li>Add necessary documentation.</li></ul></div> | <div align="center">**👤 Jannati Tajrimin Mitu (TM)**</div>  | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+| **📁 Upload File**                                | <div>**📝 Task**: <ul><li>Store various information (departments, students, teachers, etc.).</li><li>Choose accepted file formats (.pdf, .csv, .xml).</li><li>Add a user-friendly upload button.</li><li>Configure server for secure storage.</li><li>Handle errors and set permissions.</li></ul></div> | <div align="center">**👤 Sadia Hossain (SH)**</div>          | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+| **📚 Assign Course Teacher**                       | <div>**📝 Task**: <ul><li>Enable Super User to assign teachers to courses by uploading a CSV file.</li><li>Ensure prerequisites for course uploads are met.</li><li>Provide error handling for incorrect formats and upload failures.</li></ul></div>                                        | <div align="center">**👤 Rubayed All Islam (RAI)**</div>     | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+| **🛠️ Generate Class Routine**                      | <div>**📝 Task**: <ul><li>Design a frontend interface for inputting routine parameters.</li><li>Implement logic based on room availability and teacher preferences.</li><li>Ensure smooth API interaction between frontend and backend.</li><li>Conduct unit testing.</li></ul></div> | <div align="center">**👤 Akila Nipo (AN)**</div>             | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+| **📅 View Class Routine**                          | <div>**📝 Task**: <ul><li>Implement a search bar for viewing class routines.</li><li>Add filtering options based on routine type.</li><li>Ensure keyword-based search functionality.</li><li>Conduct unit testing and follow coding standards.</li></ul></div>                                      | <div align="center">**👤 Trisha Sarkar (TS)**</div>          | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+| **🔍 View Class Representative Information**       | <div>**📝 Task**: <ul><li>Add a search bar for Class Representative (CR) information.</li><li>Implement filtering options by department, semester, and name.</li><li>Ensure accurate keyword-based search functionality.</li><li>Follow coding standards and include thorough documentation.</li></ul></div> | <div align="center">**👤 Umma Sumaiya Jahan (UJ)**</div>     | <div align="center">**🗓️ Nov 2, 2024**</div>    |
+
+---
