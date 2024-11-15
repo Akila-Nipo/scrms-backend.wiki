@@ -26,10 +26,10 @@
 
 
 ## 📝 [Sprint 2 Evaluation Questions](#evaluation-questions)
-- **[What went well?](#what-went-well)**
-- **[What went wrong?](#what-went-wrong)**
-- **[How can we improve?](#how-to-improve)**
-- **[What have we learnt?](#what-have-we-learnt)**
+- **[What went well?](#evaluation-analysis)**
+- **[What went wrong?](#evaluation-analysis)**
+- **[How can we improve?](#evaluation-analysis)**
+- **[What have we learnt?](#project-tools)**
 - **[Project Tools](#project-tools)**
 - **[Development Practices](#development-practices)**
 
