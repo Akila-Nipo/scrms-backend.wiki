@@ -25,8 +25,8 @@
 ---
 
 
-## 📝 [Sprint 2 Evaluation Questions](#evaluation-questions)
-- **[What went well?](#evaluation-analysis)**
+## 📝 [Sprint 2 Evaluation Questions](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)
+- **[What went well?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
 - **[What went wrong?](#evaluation-analysis)**
 - **[How can we improve?](#evaluation-analysis)**
 - **[What have we learnt?](#project-tools)**
