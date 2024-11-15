@@ -77,6 +77,14 @@
 |  **Collaborative Coding**                        | <br> ✅ Used **GitHub** for version control, branching, and team-based code review.<br><br>✅ Used **Git Bash** for seamless CLI interactions with GitHub, streamlining code pushes, merges, and pulls.    <br><br>                                                                                             |
 
 ---
+### Timely Conduct of Meetings
+
+| **Practice**               | **Details**                                                                                                                                                                               |
+|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Regular Meetings**        | <br> ✅ Held consistent **team meetings** to review progress, discuss challenges, and set priorities.<br><br>✅ Meetings provided a platform for **feedback**, updates, and realignment of **project goals**.                                                                                                                                       |
+| **Coordination and Accountability** | <br> ✅ Promoted **responsibility** and awareness, with each member understanding their **role** and contributions.<br><br>✅ Fostered a culture of **accountability**, ensuring all tasks and deadlines were clear and adhered to.                                                                                                    |
+
+---
 
 ### Conclusion
 
